@@ -39,7 +39,7 @@ This is the current working shortlist after Marco's review. It supersedes the fi
 2. [Dzau and Boehme (1978), Stroke rehabilitation: a family-team education program](https://pubmed.ncbi.nlm.nih.gov/655837/). The conference at Massachusetts Rehabilitation Hospital explained team roles and discussed individual family concerns. Family questionnaires indicated less anxiety and better understanding of the team approach. The article reports a three-year evaluation.
 3. [Lutz et al. (2022), Implementation of interprofessional meetings preparing caregivers of patients with brain injury for discharge](https://doi.org/10.1097/NCM.0000000000000562). The pilot evaluated a structured caregiver meeting early in the inpatient stay. Preparedness improved in both groups; the sample was too small to detect a between-group difference.
 4. [Paterson et al. (2001), ‘They never told us anything’: postdischarge instruction for families of persons with brain injuries](https://doi.org/10.1002/j.2048-7940.2001.tb01925.x). Interviews with seven families contrasted their recollections of discharge preparation with providers’ accounts of multidisciplinary teaching conferences.
-5. [Yuen, Ng and Hebert (2019), Are We Giving Them What They Need in Care Conferences? Perspectives from Caregivers in Inpatient Brain Injury Rehabilitation](https://www.webofscience.com/wos/woscc/full-record/WOS:000466897000563). *Brain Injury*, 33, 280–281. The database identifies this as a meeting abstract; the citation alone does not establish methods, meeting timing or findings.
+5. [Yuen, Ng and Hebert (2019), Are We Giving Them What They Need in Care Conferences? Perspectives from Caregivers in Inpatient Brain Injury Rehabilitation](https://www.webofscience.com/wos/woscc/full-record/WOS:000466897000563). *Brain Injury*, 33, 280–281. The database record is a meeting abstract. The retrieved conference poster reports interviews with 10 caregivers about their experience of inpatient brain injury care conferences.
 6. [Neumann-Zielke (2003), The Family Conference as an example of involving the patient’s relatives in neurological early rehabilitation](https://doi.org/10.1055/s-2003-37048). Describes how relatives are involved through family conferences in early neurological rehabilitation. Verify the type of family feedback and how it was collected before final inclusion.
 7. [Abreu et al. (2002), Interdisciplinary meetings: investigating the collaboration between persons with brain injury and treatment teams](https://doi.org/10.1080/02699050210128942). Qualitative study of patient–team collaboration in post-acute brain injury rehabilitation. Retained on the shortlist; confirm applicability to the inpatient family-meeting question before final inclusion.
 
@@ -52,6 +52,10 @@ This is the current working shortlist after Marco's review. It supersedes the fi
 Vielvoye, Guldager and Doig were flagged in the initial screen but are not retained in the current shortlist. The original counts and workbook remain unchanged.
 
 ## Full-text retrieval and checks
+
+**Current shortlist (8 December 2026):** Four of seven candidate reports have a reviewable copy: three journal articles and the Yuen conference poster. Dzau and Boehme (1978), Neumann-Zielke (2003), and Abreu et al. (2002) are not yet retrieved. The [shortlist screening and retrieval log](Shortlist-screening-log.md) records access and the checks still needed. The [open Ritsma PDF](full-texts/Ritsma-et-al-2023-virtual-family-conference.pdf) is available here; the other three files are not publicly mirrored.
+
+### Earlier retrieval pass for the 54 uncertain records
 
 Of the 54 uncertain records, **18 full texts were retrieved and checked** (16 PDFs and two archived author manuscripts as full text). Two other journal pages offered a download that was not verified here, four records were conference records with no standalone full text verified, and 30 remained unretrieved. “Not retrieved” is an access status, not an exclusion. This retrieval pass did not cover the seven already flagged as likely eligible.
 
@@ -74,7 +78,9 @@ These examples informed the interview design and are separate from the current r
 ## Repository files
 
 - [Title/abstract screening workbook (XLSX)](Neurorehab-family-meetings-screening.xlsx)
-- [Full-text retrieval tracker (XLSX)](Neurorehab-full-text-tracker.xlsx)
+- [Current shortlist screening and retrieval log](Shortlist-screening-log.md)
+- [Public shortlist full-text copies and licences](full-texts/README.md)
+- [Full-text retrieval tracker for 54 uncertain records (XLSX)](Neurorehab-full-text-tracker.xlsx)
 - [Eight openly licensed full-text PDFs (ZIP)](Neurorehab-open-full-texts.zip)
 - [Search log and exact queries](Neurorehabilitation%20search%20log.md)
 - [Merged citation library (CSV)](Merged%20neurorehabilitation%20search%20results.csv)
