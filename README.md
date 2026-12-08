@@ -31,23 +31,29 @@ Eligible records collected qualitative, quantitative, or mixed-method data from 
 
 ASReview 3.0.9 (ELAS u5) prioritised records in batches; one AI-assisted screener applied the eligibility criteria. Unclear records reset the run of consecutive exclusions. The planned stopping rule was 50 consecutive exclusions. The longest run was **40**, so screening continued until the queue was exhausted. These are first-pass decisions, not independent dual screening or final study inclusions. See the [screening workbook](Neurorehab-family-meetings-screening.xlsx) for the decision log and settings.
 
-### Seven papers flagged as likely eligible
+## Reviewer shortlist (8 December 2026)
 
-These are title/abstract flags, not final full-text inclusions. The three papers advanced from the uncertain group are listed separately below.
+This is the current working shortlist after Marco's review. It supersedes the first-pass candidate list for this project, without changing the screening or retrieval audit trail. These are likely candidates, not final inclusions. There are **seven candidate reports plus one potential companion record**. The list should not be interpreted as a count of independent studies.
 
-1. [Ritsma et al. (2023), The virtual family conference in stroke rehabilitation](https://doi.org/10.1177/02692155221146448). Across 48 virtual pre-discharge conferences, 87 carers completed questionnaires on knowledge, satisfaction with information, and readiness for the transition home.
-2. [Dzau and Boehme (1978), Stroke rehabilitation: a family-team education program](https://pubmed.ncbi.nlm.nih.gov/655837/). Families completed questionnaires after a stroke rehabilitation conference that explained team roles and addressed individual concerns. They reported less anxiety and a better understanding of the team’s work.
-3. [Lutz et al. (2022), Implementation of interprofessional meetings preparing caregivers of patients with brain injury for discharge](https://doi.org/10.1097/NCM.0000000000000562). This pilot evaluated a structured caregiver meeting early in an inpatient stay. Caregiving preparedness improved in both groups, and the sample was too small to detect a difference between them.
-4. [Vielvoye et al. (2023), Informal caregiver stroke program in geriatric rehabilitation](https://doi.org/10.3390/jcm12093085). Interviews with 11 carers explored a programme that included caregiver meetings, drop-in days and other support on a nursing-home stroke rehabilitation unit.
-5. [Guldager et al. (2019), Relatives’ strategies in subacute brain injury rehabilitation](https://doi.org/10.1111/jocn.14598). Interviews with 11 relatives and observations of meetings during inpatient rehabilitation after severe traumatic brain injury explored how relatives took part and interacted with staff.
-6. [Paterson et al. (2001), ‘They never told us anything’: postdischarge instruction for families of persons with brain injuries](https://doi.org/10.1002/j.2048-7940.2001.tb01925.x). Interviews with seven families contrasted what they recalled about discharge preparation with providers’ reports of multidisciplinary teaching conferences.
-7. [Doig et al. (2025), Experiences of a novel, role-based approach to goal setting in inpatient brain injury rehabilitation](https://doi.org/10.12968/ijtr.2024.0123). Eight case studies used interviews with patients, significant others and key workers to explore collaborative goal setting, including how families could take part.
+1. [Ritsma et al. (2023), The virtual family conference in stroke rehabilitation](https://doi.org/10.1177/02692155221146448). Across 48 virtual pre-discharge conferences, 87 carers completed questionnaires about knowledge, information satisfaction and readiness for the transition home.
+2. [Dzau and Boehme (1978), Stroke rehabilitation: a family-team education program](https://pubmed.ncbi.nlm.nih.gov/655837/). The conference at Massachusetts Rehabilitation Hospital explained team roles and discussed individual family concerns. Family questionnaires indicated less anxiety and better understanding of the team approach. The article reports a three-year evaluation.
+3. [Lutz et al. (2022), Implementation of interprofessional meetings preparing caregivers of patients with brain injury for discharge](https://doi.org/10.1097/NCM.0000000000000562). The pilot evaluated a structured caregiver meeting early in the inpatient stay. Preparedness improved in both groups; the sample was too small to detect a between-group difference.
+4. [Paterson et al. (2001), ‘They never told us anything’: postdischarge instruction for families of persons with brain injuries](https://doi.org/10.1002/j.2048-7940.2001.tb01925.x). Interviews with seven families contrasted their recollections of discharge preparation with providers’ accounts of multidisciplinary teaching conferences.
+5. [Yuen, Ng and Hebert (2019), Are We Giving Them What They Need in Care Conferences? Perspectives from Caregivers in Inpatient Brain Injury Rehabilitation](https://www.webofscience.com/wos/woscc/full-record/WOS:000466897000563). *Brain Injury*, 33, 280–281. The database identifies this as a meeting abstract; the citation alone does not establish methods, meeting timing or findings.
+6. [Neumann-Zielke (2003), The Family Conference as an example of involving the patient’s relatives in neurological early rehabilitation](https://doi.org/10.1055/s-2003-37048). Describes how relatives are involved through family conferences in early neurological rehabilitation. Verify the type of family feedback and how it was collected before final inclusion.
+7. [Abreu et al. (2002), Interdisciplinary meetings: investigating the collaboration between persons with brain injury and treatment teams](https://doi.org/10.1080/02699050210128942). Qualitative study of patient–team collaboration in post-acute brain injury rehabilitation. Retained on the shortlist; confirm applicability to the inpatient family-meeting question before final inclusion.
+
+### Possible companion report: Dzau and Boehme (1976)
+
+[Family team conference: dimension of stroke rehabilitation](https://www.webofscience.com/wos/woscc/full-record/WOS:A1976CK77700056), *Archives of Physical Medicine and Rehabilitation*, 57(11), 529. The search export records a separate, single-page citation from the same authors and journal as the 1978 article, covering a closely matching topic. It may be an earlier report of the same programme, but its publication format, programme details and participant overlap could not be verified without the original page. Keep it as a linked candidate record, not a separate study, and use the 1978 article as the primary report for now. If page 529 is obtained, compare the site, dates, participants and outcomes before confirming the linkage.
+
+Vielvoye, Guldager and Doig were flagged in the initial screen but are not retained in the current shortlist. The original counts and workbook remain unchanged.
 
 ## Full-text retrieval and checks
 
 Of the 54 uncertain records, **18 full texts were retrieved and checked** (16 PDFs and two archived author manuscripts as full text). Two other journal pages offered a download that was not verified here, four records were conference records with no standalone full text verified, and 30 remained unretrieved. “Not retrieved” is an access status, not an exclusion. This retrieval pass did not cover the seven already flagged as likely eligible.
 
-Three retrieved papers reported participant feedback on actual meetings and are priorities for the review team:
+At the earlier retrieval stage, three papers were advanced for review because they reported participant feedback on actual meetings. They are historical leads, not part of the current reviewer shortlist:
 
 - [Gustafsson and Bootle](https://doi.org/10.3109/09638288.2012.740134): interviews covered both early and pre-discharge family conferences.
 - [Lynch et al.](https://doi.org/10.1080/09638288.2023.2259307): carers discussed how useful the meetings were and when they wanted them.
@@ -57,7 +63,7 @@ The [full-text tracker](Neurorehab-full-text-tracker.xlsx) records access status
 
 ## Examples for the interview guide
 
-These examples informed the interview design; they are not a list of final review inclusions.
+These examples informed the interview design and are separate from the current reviewer shortlist; some are not retained for the review.
 
 - **Both meetings.** Gustafsson and Bootle interviewed five stroke survivors and five carers after discharge. Carers discussed both early and pre-discharge conferences. This was already in the PubMed scan. [Article](https://doi.org/10.3109/09638288.2012.740134)
 - **Family perspectives and meeting design.** Guldager et al. interviewed 11 relatives and observed meetings during inpatient TBI rehabilitation. Lutz et al. piloted an early interprofessional caregiver meeting to prepare families for discharge. Dobe et al. give a co-designed early family meeting agenda. [Guldager et al.](https://doi.org/10.1111/jocn.14598) · [Lutz et al.](https://doi.org/10.1097/NCM.0000000000000562) · [Dobe et al., Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10371841/#tbl2)
