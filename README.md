@@ -45,7 +45,9 @@ This is the current working shortlist after Marco's review. It supersedes the fi
 
 ### Possible companion report: Dzau and Boehme (1976)
 
-[Family team conference: dimension of stroke rehabilitation](https://www.webofscience.com/wos/woscc/full-record/WOS:A1976CK77700056), *Archives of Physical Medicine and Rehabilitation*, 57(11), 529. The search export records a separate, single-page citation from the same authors and journal as the 1978 article, covering a closely matching topic. It may be an earlier report of the same programme, but its publication format, programme details and participant overlap could not be verified without the original page. Keep it as a linked candidate record, not a separate study, and use the 1978 article as the primary report for now. If page 529 is obtained, compare the site, dates, participants and outcomes before confirming the linkage.
+[Family team conference: dimension of stroke rehabilitation](https://www.webofscience.com/wos/woscc/full-record/WOS:A1976CK77700056), *Archives of Physical Medicine and Rehabilitation*, 57(11), 529. The search export records a separate, single-page citation from the same authors and journal as the 1978 article, covering a closely matching topic. It may be an earlier report of the same programme, but its publication format, programme details and participant overlap could not be verified without the original page.
+
+**Reviewer decision (8 December 2026):** Use the 1978 article as the primary report. Retain the 1976 citation as a potential companion, but do not count it as a separate study. If page 529 is obtained, compare the site, dates, participants and outcomes; count it separately only if it is shown to report a distinct study.
 
 Vielvoye, Guldager and Doig were flagged in the initial screen but are not retained in the current shortlist. The original counts and workbook remain unchanged.
 
